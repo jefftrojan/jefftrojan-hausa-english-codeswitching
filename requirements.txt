@@ -1,0 +1,11 @@
+transformers>=4.38
+datasets>=2.18
+torch>=2.1
+scikit-learn>=1.4
+openpyxl>=3.1
+matplotlib>=3.8
+python-docx>=1.1
+huggingface_hub>=0.21
+numpy>=1.26
+pandas>=2.2
+tqdm>=4.66

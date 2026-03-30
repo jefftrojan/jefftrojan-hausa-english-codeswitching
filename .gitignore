@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+
+# Data & outputs (large files — keep scripts, not outputs)
+*.xlsx
+*.docx
+*.pdf
+*.csv
+*.jsonl
+data/
+outputs/
+
+# Figures (regenerate with generate_figures.py)
+# figures/*.png   ← uncomment to exclude generated PNGs
+
+# Models & checkpoints
+checkpoints/
+*.bin
+*.pt
+*.safetensors
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
